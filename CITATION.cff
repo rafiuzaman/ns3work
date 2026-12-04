@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "DRL-GS: code, trained models and data for deep reinforcement learning based gateway selection in an integrated Internet-MANET"
+authors:
+  - family-names: Zaman
+    given-names: Rafi U
+    orcid: "https://orcid.org/0000-0001-6077-6669"
+  - family-names: Khan
+    given-names: Khaleel Ur Rahman
+    orcid: "https://orcid.org/0000-0002-6206-0370"
+  - family-names: Suhasini
+    given-names: Gadala
+    orcid: "https://orcid.org/0009-0000-2679-6770"
+  - family-names: Patil
+    given-names: Gouri R.
+    orcid: "https://orcid.org/0000-0002-1901-1071"
+  - family-names: Begum
+    given-names: Sayyada Hajera
+    orcid: "https://orcid.org/0000-0001-7565-5608"
+  - family-names: Khan
+    given-names: Mohammed Saleem
+    orcid: "https://orcid.org/0000-0001-8228-7073"
+version: "1.0"
+date-released: "2026-12-04"
+license: GPL-2.0-only
