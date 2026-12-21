@@ -1,7 +1,7 @@
-# Paper 7: ALAS, edge-server selection under stale load information in multi-hop vehicular edge computing
+# Paper 7: mitigating herding in edge server selection for multi-hop vehicular edge computing (ALAS)
 
-Code and data for the manuscript "ALAS: Adaptive Load Advertisement and Edge Server Selection under Stale Load
-Information in Multi-Hop Vehicular Edge Computing" (Rafi U Zaman et al., submitted to Mobile Networks and Applications).
+Code and data for the manuscript "Mitigating Herding in Edge Server Selection for Multi-Hop Vehicular Edge Computing
+with Stale Load Information" (Rafi U Zaman et al., submitted to Mobile Networks and Applications).
 
 ## Contents
 | Folder | What it holds |
