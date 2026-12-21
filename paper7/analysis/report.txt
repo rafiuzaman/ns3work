@@ -1,0 +1,215 @@
+== CORE: mean on-time share (%) per cell (10 seeds)
+pol               nearest    ll    wm   p2c  alas   dqn  oracle  alas-noage  alas-noadapt  alas-notie  alas-norel
+map  n   mix rho                                                                                                 
+grid 60  eq  0.6     71.3  45.5  68.2  48.5  70.1  77.8    71.7        69.5          69.8        70.3        48.6
+             0.9     63.1  43.7  60.7  45.2  67.7  72.8    68.9        65.4          64.2        67.8        45.8
+         het 0.6     58.4  48.8  61.1  47.3  69.9  75.5    72.3        69.9          70.3        71.4        51.2
+             0.9     50.6  46.9  55.1  45.0  67.1  72.6    69.3        67.6          65.7        67.7        51.1
+     100 eq  0.6     71.6  48.3  69.3  48.0  73.8  79.2    75.6        72.2          73.6        74.3        49.3
+             0.9     58.7  43.9  59.8  46.5  69.7  73.1    72.8        68.5          66.0        70.8        49.4
+         het 0.6     56.7  49.0  61.6  48.2  72.8  77.2    74.5        71.9          71.4        74.1        50.7
+             0.9     50.7  47.4  54.7  46.5  68.9  72.9    70.8        68.5          65.6        69.8        50.5
+hyd  100 eq  0.6     48.3  31.5  45.8  31.2  47.6  49.2    49.3        47.2          46.8        47.8        33.4
+             0.9     41.7  30.5  39.5  31.2  43.3  43.1    44.9        43.2          42.7        43.5        29.8
+         het 0.6     40.7  30.8  41.6  30.7  44.9  46.3    45.5        44.5          44.5        45.1        31.8
+             0.9     35.4  30.1  36.1  30.1  41.1  40.5    40.4        40.7          39.7        41.8        30.3
+     150 eq  0.6     50.8  30.7  47.0  31.4  48.9  51.4    50.8        49.5          48.9        48.6        32.1
+             0.9     42.7  28.7  40.9  29.5  45.1  45.1    47.1        44.3          42.8        45.4        29.3
+         het 0.6     43.1  32.1  42.7  30.8  47.5  48.6    46.9        46.3          46.7        47.2        30.5
+             0.9     35.9  28.7  37.2  29.7  43.3  42.8    43.7        42.8          41.0        43.4        29.2
+
+Pooled core means: {'nearest': 51.24, 'll': 38.53, 'wm': 51.33, 'p2c': 38.74, 'alas': 57.59, 'dqn': 60.5, 'oracle': 59.04, 'alas-noage': 57.0, 'alas-noadapt': 56.23, 'alas-notie': 58.06, 'alas-norel': 40.19}
+By map: pol   nearest     ll     wm    p2c   alas    dqn  oracle
+map                                                     
+grid    60.16  46.68  61.30  46.91  70.00  75.13   71.98
+hyd     42.32  30.38  41.35  30.57  45.18  45.88   46.09
+
+== F1 pooled core, ALAS minus baseline (points), n=160:
+alas-nearest {'mean': np.float64(6.35), 'lo': np.float64(5.05), 'hi': np.float64(7.65), 'n': 160, 'p': 1.071495868899937e-17, 'wins': 125, 'losses': 32, 'p_holm': 2.142991737799874e-17}
+alas-ll {'mean': np.float64(19.06), 'lo': np.float64(18.16), 'hi': np.float64(19.95), 'n': 160, 'p': 5.23953462037631e-28, 'wins': 160, 'losses': 0, 'p_holm': 2.6197096380038126e-27}
+alas-wm {'mean': np.float64(6.26), 'lo': np.float64(5.49), 'hi': np.float64(7.03), 'n': 160, 'p': 1.5994719062349488e-26, 'wins': 154, 'losses': 6, 'p_holm': 4.798415718704846e-26}
+alas-p2c {'mean': np.float64(18.85), 'lo': np.float64(18.0), 'hi': np.float64(19.7), 'n': 160, 'p': 5.239419276007625e-28, 'wins': 160, 'losses': 0, 'p_holm': 2.6197096380038126e-27}
+alas-oracle {'mean': np.float64(-1.45), 'lo': np.float64(-1.87), 'hi': np.float64(-1.03), 'n': 160, 'p': 2.1962422136725745e-10, 'wins': 45, 'losses': 114, 'p_holm': 2.1962422136725745e-10}
+ grid: {'nearest': np.float64(9.84), 'll': np.float64(23.32), 'wm': np.float64(8.7), 'p2c': np.float64(23.09), 'oracle': np.float64(-1.99), 'dqn': np.float64(-5.13)}  ALAS-nearest CI (np.float64(7.66), np.float64(12.02))
+ hyd: {'nearest': np.float64(2.85), 'll': np.float64(14.8), 'wm': np.float64(3.82), 'p2c': np.float64(14.6), 'oracle': np.float64(-0.91), 'dqn': np.float64(-0.7)}  ALAS-nearest CI (np.float64(1.89), np.float64(3.82))
+
+== F2 per cell (ALAS - b, mean [CI], wins/10, Holm p within the cell, 5 tests)
+('grid', 60, 'eq', 0.6) nearest -1.23 [np.float64(-4.64), np.float64(2.17)] 5/10 0.8086 ns
+('grid', 60, 'eq', 0.6) wm 1.87 [np.float64(-1.1), np.float64(4.84)] 8/10 0.6973 ns
+('grid', 60, 'eq', 0.6) oracle -1.63 [np.float64(-5.0), np.float64(1.75)] 3/10 0.6973 ns
+('grid', 60, 'eq', 0.9) nearest 4.61 [np.float64(1.96), np.float64(7.27)] 8/10 0.0195 sig+
+('grid', 60, 'eq', 0.9) wm 7.04 [np.float64(5.49), np.float64(8.6)] 10/10 0.0098 sig+
+('grid', 60, 'eq', 0.9) oracle -1.1 [np.float64(-2.17), np.float64(-0.04)] 2/10 0.0488 sig-
+('grid', 60, 'het', 0.6) nearest 11.48 [np.float64(4.84), np.float64(18.11)] 9/10 0.0098 sig+
+('grid', 60, 'het', 0.6) wm 8.78 [np.float64(5.42), np.float64(12.15)] 10/10 0.0098 sig+
+('grid', 60, 'het', 0.6) oracle -2.43 [np.float64(-5.82), np.float64(0.95)] 3/10 0.1602 ns
+('grid', 60, 'het', 0.9) nearest 16.51 [np.float64(10.49), np.float64(22.53)] 10/10 0.0098 sig+
+('grid', 60, 'het', 0.9) wm 12.09 [np.float64(8.6), np.float64(15.57)] 10/10 0.0098 sig+
+('grid', 60, 'het', 0.9) oracle -2.19 [np.float64(-4.33), np.float64(-0.06)] 2/10 0.0488 sig-
+('grid', 100, 'eq', 0.6) nearest 2.13 [np.float64(0.15), np.float64(4.11)] 8/10 0.0742 ns
+('grid', 100, 'eq', 0.6) wm 4.52 [np.float64(2.72), np.float64(6.31)] 10/10 0.0098 sig+
+('grid', 100, 'eq', 0.6) oracle -1.87 [np.float64(-3.78), np.float64(0.05)] 3/10 0.0742 ns
+('grid', 100, 'eq', 0.9) nearest 10.99 [np.float64(7.42), np.float64(14.55)] 10/10 0.0098 sig+
+('grid', 100, 'eq', 0.9) wm 9.96 [np.float64(7.83), np.float64(12.08)] 10/10 0.0098 sig+
+('grid', 100, 'eq', 0.9) oracle -3.07 [np.float64(-4.9), np.float64(-1.23)] 1/10 0.0098 sig-
+('grid', 100, 'het', 0.6) nearest 16.06 [np.float64(9.68), np.float64(22.43)] 10/10 0.0098 sig+
+('grid', 100, 'het', 0.6) wm 11.13 [np.float64(7.72), np.float64(14.54)] 10/10 0.0098 sig+
+('grid', 100, 'het', 0.6) oracle -1.69 [np.float64(-3.58), np.float64(0.2)] 2/10 0.1602 ns
+('grid', 100, 'het', 0.9) nearest 18.19 [np.float64(9.94), np.float64(26.44)] 10/10 0.0098 sig+
+('grid', 100, 'het', 0.9) wm 14.2 [np.float64(10.55), np.float64(17.85)] 10/10 0.0098 sig+
+('grid', 100, 'het', 0.9) oracle -1.91 [np.float64(-3.36), np.float64(-0.46)] 2/10 0.0195 sig-
+('hyd', 100, 'eq', 0.6) nearest -0.69 [np.float64(-2.28), np.float64(0.9)] 4/10 0.375 ns
+('hyd', 100, 'eq', 0.6) wm 1.78 [np.float64(0.15), np.float64(3.4)] 8/10 0.0977 ns
+('hyd', 100, 'eq', 0.6) oracle -1.72 [np.float64(-2.66), np.float64(-0.77)] 1/10 0.0234 sig-
+('hyd', 100, 'eq', 0.9) nearest 1.6 [np.float64(-0.36), np.float64(3.56)] 6/10 0.1758 ns
+('hyd', 100, 'eq', 0.9) wm 3.82 [np.float64(2.04), np.float64(5.6)] 10/10 0.0098 sig+
+('hyd', 100, 'eq', 0.9) oracle -1.66 [np.float64(-3.03), np.float64(-0.29)] 2/10 0.0742 ns
+('hyd', 100, 'het', 0.6) nearest 4.2 [np.float64(1.3), np.float64(7.09)] 8/10 0.0195 sig+
+('hyd', 100, 'het', 0.6) wm 3.23 [np.float64(1.2), np.float64(5.26)] 9/10 0.0117 sig+
+('hyd', 100, 'het', 0.6) oracle -0.64 [np.float64(-2.09), np.float64(0.81)] 4/10 0.375 ns
+('hyd', 100, 'het', 0.9) nearest 5.67 [np.float64(3.18), np.float64(8.16)] 10/10 0.0098 sig+
+('hyd', 100, 'het', 0.9) wm 4.94 [np.float64(3.44), np.float64(6.44)] 10/10 0.0098 sig+
+('hyd', 100, 'het', 0.9) oracle 0.62 [np.float64(-0.97), np.float64(2.22)] 7/10 0.4922 ns
+('hyd', 150, 'eq', 0.6) nearest -1.94 [np.float64(-3.79), np.float64(-0.09)] 1/10 0.043 sig-
+('hyd', 150, 'eq', 0.6) wm 1.85 [np.float64(0.69), np.float64(3.0)] 9/10 0.0117 sig+
+('hyd', 150, 'eq', 0.6) oracle -1.95 [np.float64(-3.16), np.float64(-0.73)] 2/10 0.0195 sig-
+('hyd', 150, 'eq', 0.9) nearest 2.38 [np.float64(0.93), np.float64(3.83)] 9/10 0.0195 sig+
+('hyd', 150, 'eq', 0.9) wm 4.18 [np.float64(2.73), np.float64(5.64)] 10/10 0.0098 sig+
+('hyd', 150, 'eq', 0.9) oracle -1.99 [np.float64(-3.33), np.float64(-0.64)] 1/10 0.0195 sig-
+('hyd', 150, 'het', 0.6) nearest 4.31 [np.float64(1.19), np.float64(7.44)] 8/10 0.0547 ns
+('hyd', 150, 'het', 0.6) wm 4.78 [np.float64(3.01), np.float64(6.56)] 10/10 0.0098 sig+
+('hyd', 150, 'het', 0.6) oracle 0.55 [np.float64(-1.25), np.float64(2.36)] 5/10 0.5566 ns
+('hyd', 150, 'het', 0.9) nearest 7.3 [np.float64(4.32), np.float64(10.29)] 9/10 0.0098 sig+
+('hyd', 150, 'het', 0.9) wm 6.01 [np.float64(3.75), np.float64(8.27)] 10/10 0.0098 sig+
+('hyd', 150, 'het', 0.9) oracle -0.49 [np.float64(-1.93), np.float64(0.94)] 5/10 0.5566 ns
+Per-cell significance counts (16 cells): {'nearest': {'ns': 5, 'sig+': 10, 'sig-': 1}, 'll': {'sig+': 16}, 'wm': {'ns': 2, 'sig+': 14}, 'p2c': {'sig+': 16}, 'oracle': {'ns': 9, 'sig-': 7}}
+
+== F3 ablations, ALAS minus variant (points), n=160:
+alas-noage {'mean': np.float64(0.58), 'lo': np.float64(0.17), 'hi': np.float64(1.0), 'n': 160, 'p': 0.012354255908049836, 'wins': 92, 'losses': 63, 'p_holm': 0.012354255908049836}
+alas-noadapt {'mean': np.float64(1.36), 'lo': np.float64(0.91), 'hi': np.float64(1.8), 'n': 160, 'p': 6.068787458684882e-08, 'wins': 107, 'losses': 51, 'p_holm': 1.8206362376054645e-07}
+alas-notie {'mean': np.float64(-0.47), 'lo': np.float64(-0.81), 'hi': np.float64(-0.13), 'n': 160, 'p': 0.00198137511078952, 'wins': 58, 'losses': 98, 'p_holm': 0.00396275022157904}
+alas-norel {'mean': np.float64(17.4), 'lo': np.float64(16.58), 'hi': np.float64(18.22), 'n': 160, 'p': 5.239303934094949e-28, 'wins': 160, 'losses': 0, 'p_holm': 2.0957215736379796e-27}
+ grid: {'alas-noage': np.float64(0.8), 'alas-noadapt': np.float64(1.67), 'alas-notie': np.float64(-0.77), 'alas-norel': np.float64(20.41)}
+ hyd: {'alas-noage': np.float64(0.37), 'alas-noadapt': np.float64(1.04), 'alas-notie': np.float64(-0.17), 'alas-norel': np.float64(14.38)}
+ eq: {'alas-noage': np.float64(0.77), 'alas-noadapt': np.float64(1.39), 'alas-notie': np.float64(-0.29), 'alas-norel': np.float64(18.53)}
+ het: {'alas-noage': np.float64(0.39), 'alas-noadapt': np.float64(1.33), 'alas-notie': np.float64(-0.65), 'alas-norel': np.float64(16.27)}
+
+== F4 ALAS-DQN (points), n=160:
+dqn-alas {'mean': np.float64(2.92), 'lo': np.float64(2.37), 'hi': np.float64(3.46), 'n': 160, 'p': 6.947353940213473e-17, 'wins': 125, 'losses': 32, 'p_holm': 1.3894707880426947e-16}
+dqn-nearest {'mean': np.float64(9.26), 'lo': np.float64(7.88), 'hi': np.float64(10.64), 'n': 160, 'p': 3.058764997865335e-26, 'wins': 149, 'losses': 10, 'p_holm': 9.176294993596006e-26}
+dqn-wm {'mean': np.float64(9.18), 'lo': np.float64(8.27), 'hi': np.float64(10.09), 'n': 160, 'p': 5.288784693660063e-28, 'wins': 159, 'losses': 0, 'p_holm': 2.115513877464025e-27}
+dqn-oracle {'mean': np.float64(1.47), 'lo': np.float64(0.92), 'hi': np.float64(2.02), 'n': 160, 'p': 8.757521830752721e-07, 'wins': 103, 'losses': 52, 'p_holm': 8.757521830752721e-07}
+ grid: dqn-alas {'mean': np.float64(5.13), 'lo': np.float64(4.49), 'hi': np.float64(5.78), 'n': 80, 'p': 1.4613943055885116e-14, 'wins': 76, 'losses': 3}  dqn-nearest 14.98
+ hyd: dqn-alas {'mean': np.float64(0.7), 'lo': np.float64(0.14), 'hi': np.float64(1.26), 'n': 80, 'p': 0.01306053706142418, 'wins': 49, 'losses': 29}  dqn-nearest 3.55
+ by cell dqn-alas: {"('grid', 60, 'eq', 0.6)": np.float64(7.71), "('grid', 60, 'eq', 0.9)": np.float64(5.08), "('grid', 60, 'het', 0.6)": np.float64(5.63), "('grid', 60, 'het', 0.9)": np.float64(5.42), "('grid', 100, 'eq', 0.6)": np.float64(5.41), "('grid', 100, 'eq', 0.9)": np.float64(3.42), "('grid', 100, 'het', 0.6)": np.float64(4.39), "('grid', 100, 'het', 0.9)": np.float64(4.01), "('hyd', 100, 'eq', 0.6)": np.float64(1.64), "('hyd', 100, 'eq', 0.9)": np.float64(-0.16), "('hyd', 100, 'het', 0.6)": np.float64(1.46), "('hyd', 100, 'het', 0.9)": np.float64(-0.58), "('hyd', 150, 'eq', 0.6)": np.float64(2.54), "('hyd', 150, 'eq', 0.9)": np.float64(0.02), "('hyd', 150, 'het', 0.6)": np.float64(1.14), "('hyd', 150, 'het', 0.9)": np.float64(-0.47)}
+
+== Core means of other metrics:
+              ctMeanMs   ctP95Ms  advKBps  advPerTask   herd   jain  maxBacklogMs  predMaeMs  lossUp  lossRes  expPct  noSrvPct  switches
+pol                                                                                                                                      
+nearest       1705.246  4233.204    2.526      17.115  0.530  0.797      2302.281      0.000  19.029    6.041  11.953     1.382   178.475
+ll            1449.654  3796.577    6.211      59.522  0.659  0.793       993.138    441.916  38.921   11.635   3.960     1.752   339.744
+wm            1456.069  3888.159    6.217      44.174  0.594  0.864      1678.891      0.000  25.815    8.383   5.717     1.725   299.025
+p2c           1459.193  3896.158    6.209      58.523  0.559  0.906      1118.460      0.000  38.697   11.673   3.595     1.759   372.175
+alas          1330.613  3329.224    5.528      36.639  0.532  0.853      1167.486    298.323  25.976    8.173   2.323     1.329   182.262
+dqn           1510.704  3530.018    5.288      32.794  0.533  0.831      1554.117      0.000  21.008    7.086   3.449     1.346   204.200
+oracle        1351.979  3299.408    0.000       0.000  0.521  0.854      1189.860      0.000  24.136    8.581   2.034     1.880   158.356
+alas-noage    1322.387  3358.421    5.460      36.574  0.538  0.849      1151.056    480.509  26.222    8.368   2.449     1.338   188.150
+alas-noadapt  1385.402  3517.686    6.218      41.688  0.540  0.858      1327.647    459.070  24.773    8.361   3.271     1.773   183.406
+alas-notie    1307.761  3327.418    5.539      36.359  0.524  0.860      1128.088    290.962  25.806    7.920   2.288     1.341   281.550
+alas-norel    1387.427  3608.835    5.578      52.478  0.589  0.799       854.625    267.851  39.560   11.806   2.615     1.318    81.081
+
+rho 0.9 by map:
+               herd          jain        maxBacklogMs           advKBps       
+map            grid    hyd   grid    hyd         grid       hyd    grid    hyd
+pol                                                                           
+nearest       0.525  0.524  0.877  0.762     2879.518  2485.858   3.155  1.895
+ll            0.710  0.604  0.814  0.820     1244.508  1220.192   7.754  4.655
+wm            0.631  0.574  0.959  0.806     2073.355  1820.198   7.779  4.646
+p2c           0.540  0.575  0.988  0.842     1446.508  1274.915   7.769  4.642
+alas          0.514  0.542  0.947  0.796     1355.360  1422.972   7.167  5.869
+dqn           0.518  0.530  0.932  0.778     1780.700  1943.636   6.632  5.730
+oracle        0.497  0.531  0.946  0.801     1310.998  1518.322   0.000  0.000
+alas-noage    0.518  0.548  0.931  0.791     1353.915  1402.783   7.013  5.876
+alas-noadapt  0.528  0.548  0.953  0.802     1540.986  1626.371   7.776  4.653
+alas-notie    0.509  0.538  0.955  0.796     1309.185  1346.963   7.324  5.834
+alas-norel    0.569  0.603  0.880  0.753     1077.662   983.343   7.271  5.493
+
+ALAS - b on advKBps: {'nearest': np.float64(3.0), 'll': np.float64(-0.68), 'wm': np.float64(-0.69), 'p2c': np.float64(-0.68)}
+ALAS - b on ctMeanMs: {'nearest': np.float64(-374.63), 'll': np.float64(-119.04), 'wm': np.float64(-125.46), 'p2c': np.float64(-128.58)}
+ALAS - b on herd: {'nearest': np.float64(0.0), 'll': np.float64(-0.13), 'wm': np.float64(-0.06), 'p2c': np.float64(-0.03)}
+predMAE alas vs alas-noage (ms): {'mean': np.float64(-182.19), 'lo': np.float64(-190.2), 'hi': np.float64(-174.17), 'n': 160, 'p': 5.3391989435843155e-28, 'wins': 1, 'losses': 159} ll: 441.9
+
+== SUBSETS (ALAS minus b; mean [CI], wins/n)
+('D', 0.9, 2.0) means {'alas': 59.9, 'dqn': 58.3, 'll': 38.9, 'nearest': 43.6, 'oracle': 63.8, 'p2c': 38.0, 'wm': 47.1}
+   alas-nearest 16.39 [np.float64(10.32), np.float64(22.47)] 10/10
+   alas-ll 21.03 [np.float64(18.92), np.float64(23.15)] 10/10
+   alas-wm 12.89 [np.float64(9.2), np.float64(16.57)] 10/10
+   alas-p2c 21.99 [np.float64(20.08), np.float64(23.9)] 10/10
+   alas-oracle -3.85 [np.float64(-5.83), np.float64(-1.87)] 1/10
+   alas-dqn 1.64 [np.float64(-1.86), np.float64(5.15)] 6/10
+('D', 0.9, 4.0) means {'alas': 73.2, 'dqn': 78.8, 'll': 53.3, 'nearest': 53.8, 'oracle': 75.1, 'p2c': 52.3, 'wm': 61.7}
+   alas-nearest 19.35 [np.float64(11.86), np.float64(26.85)] 10/10
+   alas-ll 19.89 [np.float64(17.94), np.float64(21.83)] 10/10
+   alas-wm 11.41 [np.float64(9.46), np.float64(13.36)] 10/10
+   alas-p2c 20.87 [np.float64(19.24), np.float64(22.5)] 10/10
+   alas-oracle -1.98 [np.float64(-3.89), np.float64(-0.08)] 3/10
+   alas-dqn -5.6 [np.float64(-6.93), np.float64(-4.28)] 0/10
+('N', 0.9, 3.0) means {'alas': 68.6, 'dqn': 71.4, 'll': 46.1, 'nearest': 46.0, 'oracle': 70.2, 'p2c': 47.4, 'wm': 53.3}
+   alas-nearest 22.53 [np.float64(16.1), np.float64(28.96)] 10/10
+   alas-ll 22.47 [np.float64(19.17), np.float64(25.76)] 10/10
+   alas-wm 15.25 [np.float64(11.86), np.float64(18.64)] 10/10
+   alas-p2c 21.18 [np.float64(19.04), np.float64(23.32)] 10/10
+   alas-oracle -1.69 [np.float64(-3.11), np.float64(-0.27)] 2/10
+   alas-dqn -2.83 [np.float64(-5.11), np.float64(-0.55)] 2/10
+('R', 0.9, 3.0) means {'alas': 41.3, 'dqn': 48.5, 'll': 18.3, 'nearest': 38.4, 'oracle': 42.7, 'p2c': 18.3, 'wm': 36.0}
+   alas-nearest 2.83 [np.float64(-1.94), np.float64(7.6)] 6/10
+   alas-ll 22.93 [np.float64(19.92), np.float64(25.93)] 10/10
+   alas-wm 5.24 [np.float64(1.96), np.float64(8.52)] 9/10
+   alas-p2c 22.92 [np.float64(21.14), np.float64(24.7)] 10/10
+   alas-oracle -1.39 [np.float64(-4.13), np.float64(1.36)] 4/10
+   alas-dqn -7.24 [np.float64(-8.99), np.float64(-5.5)] 0/10
+('S', 0.6, 3.0) means {'alas': 72.9, 'dqn': 76.4, 'll': 50.4, 'nearest': 57.2, 'oracle': 75.0, 'p2c': 48.5, 'wm': 62.3}
+   alas-nearest 15.68 [np.float64(9.19), np.float64(22.18)] 10/10
+   alas-ll 22.52 [np.float64(18.59), np.float64(26.46)] 10/10
+   alas-wm 10.61 [np.float64(7.38), np.float64(13.84)] 10/10
+   alas-p2c 24.37 [np.float64(22.04), np.float64(26.71)] 10/10
+   alas-oracle -2.14 [np.float64(-3.83), np.float64(-0.46)] 1/10
+   alas-dqn -3.48 [np.float64(-5.74), np.float64(-1.23)] 1/10
+('S', 0.9, 3.0) means {'alas': 68.4, 'dqn': 72.9, 'll': 48.1, 'nearest': 49.9, 'oracle': 71.4, 'p2c': 47.7, 'wm': 54.8}
+   alas-nearest 18.43 [np.float64(10.33), np.float64(26.53)] 10/10
+   alas-ll 20.25 [np.float64(18.3), np.float64(22.21)] 10/10
+   alas-wm 13.53 [np.float64(10.41), np.float64(16.65)] 10/10
+   alas-p2c 20.61 [np.float64(18.51), np.float64(22.71)] 10/10
+   alas-oracle -3.03 [np.float64(-4.36), np.float64(-1.7)] 0/10
+   alas-dqn -4.57 [np.float64(-7.34), np.float64(-1.8)] 2/10
+Subset ALAS-nearest Holm p: {"('D', 0.9, 2.0)": 0.0117, "('D', 0.9, 4.0)": 0.0117, "('N', 0.9, 3.0)": 0.0117, "('R', 0.9, 3.0)": 0.5508, "('S', 0.6, 3.0)": 0.0117, "('S', 0.9, 3.0)": 0.0117}
+Subset ALAS-wm Holm p: {"('D', 0.9, 2.0)": 0.0117, "('D', 0.9, 4.0)": 0.0117, "('N', 0.9, 3.0)": 0.0117, "('R', 0.9, 3.0)": 0.0293, "('S', 0.6, 3.0)": 0.0117, "('S', 0.9, 3.0)": 0.0117}
+Subset ALAS-dqn Holm p: {"('D', 0.9, 2.0)": (np.float64(1.64), 0.4316), "('D', 0.9, 4.0)": (np.float64(-5.6), 0.0117), "('N', 0.9, 3.0)": (np.float64(-2.83), 0.0547), "('R', 0.9, 3.0)": (np.float64(-7.24), 0.0117), "('S', 0.6, 3.0)": (np.float64(-3.48), 0.0195), "('S', 0.9, 3.0)": (np.float64(-4.57), 0.0117)}
+
+== W sweep (grid n100 het rho0.9, 10 seeds)
+            onTimePct  advKBps  ctMeanMs  herd
+pol                                           
+alas-t0.15      68.17    12.29   1434.97  0.54
+alas-t0.3       68.49    11.48   1468.03  0.54
+alas-t0.6       68.89     8.66   1428.17  0.54
+alas-t1.2       68.29     5.78   1418.33  0.54
+ll-i1           49.17    19.54   1444.50  0.73
+ll-i10          36.47     2.00   2031.65  0.90
+ll-i2           47.40     9.88   1584.68  0.79
+ll-i5           41.78     4.00   1736.40  0.87
+Same cell in core:
+              onTimePct  advKBps
+pol                             
+alas              68.89     8.66
+alas-noadapt      65.62     9.91
+alas-noage        68.47     8.37
+alas-norel        50.46     8.18
+alas-notie        69.84     8.93
+dqn               72.90     8.48
+ll                47.40     9.88
+nearest           50.69     4.02
+oracle            70.80     0.00
+p2c               46.53     9.91
+wm                54.69     9.89
+
+== DQN training: episodes 100 wall h 38.8 first10 onTime 0.477 last10 0.748 steps total 68746

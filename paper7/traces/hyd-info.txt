@@ -1,0 +1,49 @@
+hyd n20 s1 vehicles 0 lines 0
+hyd n100 s201 vehicles 1 lines 210
+hyd n150 s201 vehicles 1 lines 214
+hyd n100 s202 vehicles 1 lines 210
+hyd n150 s202 vehicles 1 lines 214
+hyd n100 s203 vehicles 2 lines 429
+hyd n150 s203 vehicles 2 lines 435
+hyd n100 s204 vehicles 0 lines 0
+hyd n150 s204 vehicles 2 lines 412
+hyd n100 s205 vehicles 0 lines 0
+hyd n150 s205 vehicles 0 lines 0
+hyd n100 s206 vehicles 0 lines 0
+hyd n150 s206 vehicles 0 lines 0
+hyd n100 s207 vehicles 1 lines 211
+hyd n150 s207 vehicles 1 lines 215
+hyd n100 s208 vehicles 0 lines 0
+hyd n150 s208 vehicles 0 lines 0
+hyd n100 s209 vehicles 0 lines 0
+hyd n150 s209 vehicles 0 lines 0
+hyd n100 s210 vehicles 1 lines 209
+hyd n150 s210 vehicles 1 lines 213
+hyd n20 s1 vehicles 20 lines 470
+hyd n100 s201 vehicles 10 lines 2102
+hyd n150 s201 vehicles 14 lines 2966
+hyd n100 s202 vehicles 101 lines 21468
+hyd n150 s202 vehicles 151 lines 32066
+hyd n100 s203 vehicles 101 lines 21464
+hyd n150 s203 vehicles 151 lines 32070
+hyd n100 s11 vehicles 101 lines 21471 tripseed 11
+hyd n150 s11 vehicles 151 lines 32082 tripseed 11
+hyd n100 s12 vehicles 101 lines 21464 tripseed 12
+hyd n150 s12 vehicles 151 lines 32087 tripseed 3012
+hyd n100 s13 vehicles 101 lines 21464 tripseed 13
+hyd n150 s13 vehicles 151 lines 32072 tripseed 13
+hyd n100 s14 vehicles 101 lines 21467 tripseed 14
+hyd n150 s14 vehicles 151 lines 32084 tripseed 14
+hyd n100 s15 vehicles 101 lines 21470 tripseed 15
+hyd n150 s15 vehicles 151 lines 32082 tripseed 15
+hyd n100 s16 vehicles 101 lines 21464 tripseed 16
+hyd n150 s16 vehicles 151 lines 32083 tripseed 16
+hyd n100 s17 vehicles 101 lines 21470 tripseed 17
+hyd n150 s17 vehicles 151 lines 32082 tripseed 17
+hyd n100 s18 vehicles 101 lines 21465 tripseed 1018
+hyd n150 s18 vehicles 151 lines 32076 tripseed 1018
+hyd n100 s19 vehicles 10 lines 2124 tripseed 19
+hyd n150 s19 vehicles 151 lines 32083 tripseed 3019
+hyd n100 s20 vehicles 101 lines 21472 tripseed 20
+hyd n150 s20 vehicles 151 lines 32082 tripseed 20
+hyd n100 s19 vehicles 101 lines 21469 tripseed 4019

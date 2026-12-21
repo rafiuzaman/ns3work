@@ -1,0 +1,63 @@
+grid n100 s201 vehicles 101 lines 21448
+grid n200 s201 vehicles 200 lines 42438
+grid n100 s202 vehicles 101 lines 21451
+grid n200 s202 vehicles 200 lines 42410
+grid n100 s203 vehicles 101 lines 21454
+grid n200 s203 vehicles 200 lines 42373
+grid n100 s204 vehicles 101 lines 21458
+grid n200 s204 vehicles 200 lines 42399
+grid n100 s205 vehicles 101 lines 21462
+grid n200 s205 vehicles 200 lines 42361
+grid n100 s206 vehicles 101 lines 21460
+grid n200 s206 vehicles 200 lines 42431
+grid n100 s207 vehicles 101 lines 21453
+grid n200 s207 vehicles 200 lines 42418
+grid n100 s208 vehicles 101 lines 21450
+grid n200 s208 vehicles 200 lines 42397
+grid n100 s209 vehicles 101 lines 21433
+grid n200 s209 vehicles 200 lines 42384
+grid n100 s210 vehicles 101 lines 21451
+grid n200 s210 vehicles 200 lines 42438
+grid n150 s201 vehicles 151 lines 32054
+grid n150 s202 vehicles 151 lines 32045
+grid n150 s203 vehicles 151 lines 32034
+grid n150 s204 vehicles 151 lines 32021
+grid n150 s205 vehicles 151 lines 32036
+grid n150 s206 vehicles 151 lines 32055
+grid n150 s207 vehicles 151 lines 32050
+grid n150 s208 vehicles 151 lines 32026
+grid n150 s209 vehicles 151 lines 32028
+grid n150 s210 vehicles 151 lines 32058
+grid n100 s101 vehicles 101 lines 21459
+grid n100 s102 vehicles 101 lines 21433
+grid n100 s103 vehicles 101 lines 21461
+grid n60 s11 vehicles 61 lines 12969 tripseed 11
+grid n100 s11 vehicles 101 lines 21456 tripseed 11
+grid n150 s11 vehicles 151 lines 32062 tripseed 11
+grid n60 s12 vehicles 61 lines 12965 tripseed 12
+grid n100 s12 vehicles 101 lines 21450 tripseed 12
+grid n150 s12 vehicles 151 lines 32048 tripseed 12
+grid n60 s13 vehicles 61 lines 12971 tripseed 13
+grid n100 s13 vehicles 101 lines 21461 tripseed 13
+grid n150 s13 vehicles 151 lines 32054 tripseed 13
+grid n60 s14 vehicles 61 lines 12961 tripseed 14
+grid n100 s14 vehicles 101 lines 21455 tripseed 14
+grid n150 s14 vehicles 151 lines 32045 tripseed 14
+grid n60 s15 vehicles 61 lines 12964 tripseed 15
+grid n100 s15 vehicles 101 lines 21445 tripseed 15
+grid n150 s15 vehicles 151 lines 32019 tripseed 15
+grid n60 s16 vehicles 61 lines 12971 tripseed 16
+grid n100 s16 vehicles 101 lines 21454 tripseed 16
+grid n150 s16 vehicles 151 lines 32031 tripseed 16
+grid n60 s17 vehicles 61 lines 12965 tripseed 17
+grid n100 s17 vehicles 101 lines 21452 tripseed 17
+grid n150 s17 vehicles 151 lines 32009 tripseed 17
+grid n60 s18 vehicles 61 lines 12967 tripseed 18
+grid n100 s18 vehicles 101 lines 21452 tripseed 18
+grid n150 s18 vehicles 151 lines 32035 tripseed 18
+grid n60 s19 vehicles 61 lines 12968 tripseed 19
+grid n100 s19 vehicles 101 lines 21453 tripseed 19
+grid n150 s19 vehicles 151 lines 32050 tripseed 19
+grid n60 s20 vehicles 61 lines 12968 tripseed 20
+grid n100 s20 vehicles 101 lines 21436 tripseed 20
+grid n150 s20 vehicles 151 lines 32048 tripseed 20

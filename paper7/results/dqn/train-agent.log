@@ -1,0 +1,60 @@
+UPLOADBYHOP,1:385/398,2:80/104,3:4/8
+DECISION,us,0,n,0
+LEARN,model,-,steps,572,resolved,563,onTimeAll,0.772647
+episode 91 seed 101 eq rho 0.6 run 5092: 572 steps, 560 resolved, on-time share 0.773, eps 0.050, 965 s
+RESULTHDR,policy,routing,label,mobility,channel,shadowSigma,txPower,numVeh,numSrv,capTotal,capMix,rho,taskRate,workMean,nParts,deadline,advInterval,advTtl,wA,wB,hopMs,margin,theta,tMin,tMax,alasOff,simTime,run,generated,noServer,sent,arrived,expired,served,resultRx,onTime,onTimePct,lostUpload,lostResult,ctMeanMs,ctP95Ms,advSent,advFwd,advPkts,advKBps,advPerTask,partsSent,partsRx,switches,decisions,herd,jain,maxBacklogMs,overPct,predMaeMs,predBiasMs,predN,cap0,cap1,cap2,cap3,share0,util0,share1,util1,share2,util2,share3,util3
+RESULT,gym,olsr,grid,ns2,nakagami,8,18.4,101,4,12000,1:1:2:4,0.9,0.0534653,2000,1,3,2,4,1,1,20,0.03,0.6,1,5,none,200,5093,783,0,783,687,21,666,614,556,71.0089,96,52,1680.12,3552.77,380,24949,25329,9.18176,41.2524,872,769,289,783,0.538749,0.935358,1815.07,7.1875,0,0,0,3000,1500,6000,1500,0.146871,0.382321,0.150702,0.678549,0.466156,0.750878,0.236271,0.852573
+DROPS
+UPLOADBYHOP,1:460/474,2:205/268,3:22/37,4:0/4
+DECISION,us,0,n,0
+LEARN,model,-,steps,872,resolved,862,onTimeAll,0.709977
+episode 92 seed 103 het rho 0.9 run 5093: 872 steps, 860 resolved, on-time share 0.709, eps 0.050, 998 s
+RESULTHDR,policy,routing,label,mobility,channel,shadowSigma,txPower,numVeh,numSrv,capTotal,capMix,rho,taskRate,workMean,nParts,deadline,advInterval,advTtl,wA,wB,hopMs,margin,theta,tMin,tMax,alasOff,simTime,run,generated,noServer,sent,arrived,expired,served,resultRx,onTime,onTimePct,lostUpload,lostResult,ctMeanMs,ctP95Ms,advSent,advFwd,advPkts,advKBps,advPerTask,partsSent,partsRx,switches,decisions,herd,jain,maxBacklogMs,overPct,predMaeMs,predBiasMs,predN,cap0,cap1,cap2,cap3,share0,util0,share1,util1,share2,util2,share3,util3
+RESULT,gym,olsr,grid,ns2,nakagami,8,18.4,101,4,12000,1:1:2:4,0.9,0.0534653,2000,1,3,2,4,1,1,20,0.03,0.6,1,5,none,200,5094,769,0,769,696,27,669,606,538,69.961,73,63,1716.64,3677.38,387,27618,28005,10.1518,46.2129,856,770,316,769,0.493755,0.949958,2052.62,12.8125,0,0,0,6000,1500,1500,3000,0.284785,0.508761,0.174252,0.653636,0.157347,0.613216,0.383615,0.928802
+DROPS
+UPLOADBYHOP,1:524/533,2:135/173,3:32/51,4:5/9,255:0/3
+DECISION,us,0,n,0
+LEARN,model,-,steps,856,resolved,845,onTimeAll,0.68284
+episode 93 seed 102 het rho 0.9 run 5094: 856 steps, 840 resolved, on-time share 0.685, eps 0.050, 873 s
+RESULTHDR,policy,routing,label,mobility,channel,shadowSigma,txPower,numVeh,numSrv,capTotal,capMix,rho,taskRate,workMean,nParts,deadline,advInterval,advTtl,wA,wB,hopMs,margin,theta,tMin,tMax,alasOff,simTime,run,generated,noServer,sent,arrived,expired,served,resultRx,onTime,onTimePct,lostUpload,lostResult,ctMeanMs,ctP95Ms,advSent,advFwd,advPkts,advKBps,advPerTask,partsSent,partsRx,switches,decisions,herd,jain,maxBacklogMs,overPct,predMaeMs,predBiasMs,predN,cap0,cap1,cap2,cap3,share0,util0,share1,util1,share2,util2,share3,util3
+RESULT,gym,olsr,grid,ns2,nakagami,8,18.4,101,4,12000,1:1:1:1,0.6,0.0356436,2000,1,3,2,4,1,1,20,0.03,0.6,1,5,none,200,5095,531,0,531,476,8,468,442,412,77.5895,55,26,1283.16,3181.56,280,16865,17145,6.21506,38.7896,591,532,163,531,0.516667,0.884846,1178.64,3.75,0,0,0,3000,3000,3000,3000,0.167608,0.262641,0.265537,0.450014,0.193974,0.399747,0.372881,0.717458
+DROPS
+UPLOADBYHOP,1:387/404,2:83/116,3:6/9,255:0/2
+DECISION,us,0,n,0
+LEARN,model,-,steps,591,resolved,585,onTimeAll,0.776068
+episode 94 seed 102 eq rho 0.6 run 5095: 591 steps, 575 resolved, on-time share 0.777, eps 0.050, 894 s
+RESULTHDR,policy,routing,label,mobility,channel,shadowSigma,txPower,numVeh,numSrv,capTotal,capMix,rho,taskRate,workMean,nParts,deadline,advInterval,advTtl,wA,wB,hopMs,margin,theta,tMin,tMax,alasOff,simTime,run,generated,noServer,sent,arrived,expired,served,resultRx,onTime,onTimePct,lostUpload,lostResult,ctMeanMs,ctP95Ms,advSent,advFwd,advPkts,advKBps,advPerTask,partsSent,partsRx,switches,decisions,herd,jain,maxBacklogMs,overPct,predMaeMs,predBiasMs,predN,cap0,cap1,cap2,cap3,share0,util0,share1,util1,share2,util2,share3,util3
+RESULT,gym,olsr,grid,ns2,nakagami,8,18.4,101,4,12000,1:1:2:4,0.9,0.0534653,2000,1,3,2,4,1,1,20,0.03,0.6,1,5,none,200,5096,765,0,765,685,31,654,596,533,69.6732,80,58,1576.54,3534.21,331,22625,22956,8.32155,38.5168,846,755,271,765,0.533946,0.892327,1631.43,7.1875,0,0,0,1500,1500,6000,3000,0.0901961,0.333834,0.139869,0.463371,0.385621,0.655707,0.384314,0.867126
+DROPS
+UPLOADBYHOP,1:481/492,2:187/245,3:16/25,4:1/3
+DECISION,us,0,n,0
+LEARN,model,-,steps,846,resolved,841,onTimeAll,0.689655
+episode 95 seed 103 het rho 0.9 run 5096: 846 steps, 833 resolved, on-time share 0.690, eps 0.050, 1233 s
+RESULTHDR,policy,routing,label,mobility,channel,shadowSigma,txPower,numVeh,numSrv,capTotal,capMix,rho,taskRate,workMean,nParts,deadline,advInterval,advTtl,wA,wB,hopMs,margin,theta,tMin,tMax,alasOff,simTime,run,generated,noServer,sent,arrived,expired,served,resultRx,onTime,onTimePct,lostUpload,lostResult,ctMeanMs,ctP95Ms,advSent,advFwd,advPkts,advKBps,advPerTask,partsSent,partsRx,switches,decisions,herd,jain,maxBacklogMs,overPct,predMaeMs,predBiasMs,predN,cap0,cap1,cap2,cap3,share0,util0,share1,util1,share2,util2,share3,util3
+RESULT,gym,olsr,grid,ns2,nakagami,8,18.4,101,4,12000,1:1:2:4,0.6,0.0356436,2000,1,3,2,4,1,1,20,0.03,0.6,1,5,none,200,5097,504,0,504,451,7,444,428,407,80.754,53,16,1239.89,2981.28,276,14564,14840,5.3795,34.6729,564,503,192,504,0.531336,0.950585,1063.04,1.875,0,0,0,3000,6000,1500,1500,0.190476,0.370646,0.380952,0.431053,0.152778,0.365321,0.275794,0.616018
+DROPS
+UPLOADBYHOP,1:355/362,2:89/128,3:7/13,4:0/1
+DECISION,us,0,n,0
+LEARN,model,-,steps,564,resolved,558,onTimeAll,0.799283
+episode 96 seed 102 het rho 0.6 run 5097: 564 steps, 556 resolved, on-time share 0.800, eps 0.050, 821 s
+RESULTHDR,policy,routing,label,mobility,channel,shadowSigma,txPower,numVeh,numSrv,capTotal,capMix,rho,taskRate,workMean,nParts,deadline,advInterval,advTtl,wA,wB,hopMs,margin,theta,tMin,tMax,alasOff,simTime,run,generated,noServer,sent,arrived,expired,served,resultRx,onTime,onTimePct,lostUpload,lostResult,ctMeanMs,ctP95Ms,advSent,advFwd,advPkts,advKBps,advPerTask,partsSent,partsRx,switches,decisions,herd,jain,maxBacklogMs,overPct,predMaeMs,predBiasMs,predN,cap0,cap1,cap2,cap3,share0,util0,share1,util1,share2,util2,share3,util3
+RESULT,gym,olsr,grid,ns2,nakagami,8,18.4,101,4,12000,1:1:2:4,0.6,0.0356436,2000,1,3,2,4,1,1,20,0.03,0.6,1,5,none,200,5098,505,0,505,452,11,441,422,380,75.2475,53,19,1368.66,3503.25,265,17308,17573,6.37021,41.6422,566,504,192,505,0.506032,0.869096,1128.35,1.875,0,0,0,3000,1500,6000,1500,0.148515,0.184954,0.168317,0.480225,0.382178,0.423942,0.30099,0.659709
+DROPS
+UPLOADBYHOP,1:337/345,2:98/135,3:16/23,4:1/2
+DECISION,us,0,n,0
+LEARN,model,-,steps,566,resolved,562,onTimeAll,0.754448
+episode 97 seed 103 het rho 0.6 run 5098: 566 steps, 557 resolved, on-time share 0.754, eps 0.050, 919 s
+RESULTHDR,policy,routing,label,mobility,channel,shadowSigma,txPower,numVeh,numSrv,capTotal,capMix,rho,taskRate,workMean,nParts,deadline,advInterval,advTtl,wA,wB,hopMs,margin,theta,tMin,tMax,alasOff,simTime,run,generated,noServer,sent,arrived,expired,served,resultRx,onTime,onTimePct,lostUpload,lostResult,ctMeanMs,ctP95Ms,advSent,advFwd,advPkts,advKBps,advPerTask,partsSent,partsRx,switches,decisions,herd,jain,maxBacklogMs,overPct,predMaeMs,predBiasMs,predN,cap0,cap1,cap2,cap3,share0,util0,share1,util1,share2,util2,share3,util3
+RESULT,gym,olsr,grid,ns2,nakagami,8,18.4,101,4,12000,1:1:2:4,0.6,0.0356436,2000,1,3,2,4,1,1,20,0.03,0.6,1,5,none,200,5099,518,0,518,455,11,444,418,394,76.0618,63,26,1203.05,3153.06,255,14334,14589,5.28851,34.9019,566,497,200,518,0.497302,0.952583,1042.88,1.25,0,0,0,1500,6000,3000,1500,0.133205,0.30552,0.368726,0.412981,0.249035,0.446794,0.249035,0.577932
+DROPS
+UPLOADBYHOP,1:356/369,2:89/128,3:10/18,4:0/1,255:0/2
+DECISION,us,0,n,0
+LEARN,model,-,steps,566,resolved,559,onTimeAll,0.754919
+episode 98 seed 102 het rho 0.6 run 5099: 566 steps, 556 resolved, on-time share 0.755, eps 0.050, 828 s
+RESULTHDR,policy,routing,label,mobility,channel,shadowSigma,txPower,numVeh,numSrv,capTotal,capMix,rho,taskRate,workMean,nParts,deadline,advInterval,advTtl,wA,wB,hopMs,margin,theta,tMin,tMax,alasOff,simTime,run,generated,noServer,sent,arrived,expired,served,resultRx,onTime,onTimePct,lostUpload,lostResult,ctMeanMs,ctP95Ms,advSent,advFwd,advPkts,advKBps,advPerTask,partsSent,partsRx,switches,decisions,herd,jain,maxBacklogMs,overPct,predMaeMs,predBiasMs,predN,cap0,cap1,cap2,cap3,share0,util0,share1,util1,share2,util2,share3,util3
+RESULT,gym,olsr,grid,ns2,nakagami,8,18.4,101,4,12000,1:1:2:4,0.6,0.0356436,2000,1,3,2,4,1,1,20,0.03,0.6,1,5,none,200,5100,501,0,501,456,15,441,413,373,74.4511,45,28,1518.07,3522.25,276,16760,17036,6.17555,41.2494,554,504,156,501,0.539977,0.864235,1281.35,2.5,0,0,0,6000,1500,1500,3000,0.281437,0.320837,0.147705,0.393013,0.131737,0.332836,0.439122,0.756709
+DROPS
+UPLOADBYHOP,1:351/367,2:96/117,3:8/15,4:1/2
+DECISION,us,0,n,0
+LEARN,model,-,steps,554,resolved,542,onTimeAll,0.739852
+episode 99 seed 102 het rho 0.6 run 5100: 554 steps, 540 resolved, on-time share 0.739, eps 0.050, 825 s
