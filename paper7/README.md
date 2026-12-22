@@ -1,7 +1,7 @@
-# Paper 7: mitigating herding in edge server selection for multi-hop vehicular edge computing (ALAS)
+# Paper 7: edge server selection under stale load advertisements in multi-hop vehicular edge computing (ALAS)
 
-Code and data for the manuscript "Mitigating Herding in Edge Server Selection for Multi-Hop Vehicular Edge Computing
-with Stale Load Information" (Rafi U Zaman et al., submitted to Mobile Networks and Applications).
+Code and data for the manuscript "Edge Server Selection under Stale Load Advertisements in Multi-Hop Vehicular Edge
+Computing" (Rafi U Zaman et al., submitted to Mobile Networks and Applications).
 
 ## Contents
 | Folder | What it holds |
