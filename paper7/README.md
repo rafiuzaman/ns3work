@@ -23,3 +23,7 @@ with Stale Load Information" (Rafi U Zaman et al., submitted to Mobile Networks 
 IEEE 802.11p (10 MHz, 6 Mb/s data rate) with Friis + Nakagami fading (shadowing in one subset), OLSR (AODV in one subset), 200 s per run,
 task deadline 3 s, mean task work 2,000 Mc, total edge capacity 12,000 Mc/s over 4 RSU servers, advert TTL 4 hops.
 Runs were made on two Ubuntu virtual machines (2 cores, 4 GB; and 8 cores), 2-3 runs at a time.
+
+## License
+Code and trained weights: GPL version 2. Data: CC BY 4.0. The Hyderabad road network is derived from OpenStreetMap
+(ODbL 1.0, (c) OpenStreetMap contributors). Details are in `LICENSE.md`.
