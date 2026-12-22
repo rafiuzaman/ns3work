@@ -125,6 +125,9 @@ struct LegatoConfig
     double wE = 1.0, wF = 0.0;
     // ucb: discounted UCB1 (discount per decision epoch, exploration constant)
     double ucbGamma = 0.95, ucbC = 0.1, ucbWait = 6.0;
+    uint32_t clipValid = 0; // 0 = off
+    uint32_t fixValid = 0; // 0 = off
+    std::string decLog; // empty = off
     std::vector<bool> featMask = std::vector<bool>(14, false); // ablation: features forced to 0
 };
 static LegatoConfig g_cfg;
@@ -1184,6 +1187,26 @@ class NodeAgent : public Application
     uint32_t Learned(const std::vector<uint32_t>& c)
     {
         uint32_t nValid = c.size();
+        if (!g_cfg.decLog.empty())
+        { // 22 Dec 2026: features of every valid gateway at every decision (true count in the last field)
+            static std::ofstream dl(g_cfg.decLog);
+            static uint64_t did = 0;
+            ++did;
+            for (uint32_t gw : c)
+            {
+                dl << did << ',' << m_idx << ',' << Simulator::Now().GetSeconds() << ',' << g_gwIndex.at(gw);
+                for (double v : Features(gw, nValid)) dl << ',' << v;
+                dl << '\n';
+            }
+        }
+        if (g_cfg.fixValid > 0)
+        {
+            nValid = g_cfg.fixValid; // 22 Dec 2026 diagnostic: hold the valid-gateway input at a fixed value
+        }
+        if (g_cfg.clipValid > 0)
+        {
+            nValid = std::min(nValid, g_cfg.clipValid); // 22 Dec 2026 diagnostic: cap the valid-gateway input
+        }
         if (g_cfg.policy == P_LEGATO)
         {
             auto t0 = std::chrono::steady_clock::now();
@@ -1618,6 +1641,9 @@ main(int argc, char* argv[])
     cmd.AddValue("ucbGamma", "ucb: discount per decision epoch", g_cfg.ucbGamma);
     cmd.AddValue("ucbC", "ucb: exploration constant", g_cfg.ucbC);
     cmd.AddValue("ucbWait", "ucb: seconds without a report after which a gateway counts as delivering nothing", g_cfg.ucbWait);
+    cmd.AddValue("decLog", "file for the features at every decision (empty = off)", g_cfg.decLog);
+    cmd.AddValue("fixValid", "hold the valid-gateway-count input of the learned policy at this value (0 = off)", g_cfg.fixValid);
+    cmd.AddValue("clipValid", "cap the valid-gateway-count input of the learned policy (0 = off)", g_cfg.clipValid);
     cmd.AddValue("featMask", "ablation: comma-separated feature indices forced to 0 (none = no mask)", featMask);
     cmd.AddValue("fading", "1 = Nakagami fading channel (m 3/1.5/1, 9 dBm), 0 = ideal channel", fading);
     cmd.Parse(argc, argv);
