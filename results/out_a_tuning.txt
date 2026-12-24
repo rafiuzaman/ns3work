@@ -1,0 +1,23 @@
+tasks equal: True
+gain over the fixed plan, points: all / 600 s / 300 s, km flown
+k1.chase-r10       n6  +3.20  +3.90  +2.50   11.5 km
+k1.tt-l0.5         n6  +2.70  +3.69  +1.71    0.5 km
+k1.tt-l0           n6  +2.55  +3.17  +1.92    0.5 km
+k1.tt-l1           n6  +2.52  +4.04  +1.01    0.7 km
+k1.chase-r60       n6  +2.01  +2.32  +1.69    5.1 km
+k1.aura-r10m0.5    n6  +0.92  +1.66  +0.17    2.7 km
+k1.aura-r10m1      n6  +0.81  +1.50  +0.12    2.6 km
+k1.aura-r10m2      n6  +0.72  +0.75  +0.70    1.7 km
+k1.chase-r30       n6  +0.70  +1.60  -0.20    7.0 km
+k1.aura-r30m0.5    n6  +0.65  +1.34  -0.04    1.8 km
+k1.aura-r30m1      n6  +0.62  +1.28  -0.04    1.8 km
+k1.aura-r30m2      n6  +0.25  +0.69  -0.19    1.3 km
+k1.aura-r60m1      n6  +0.09  +0.37  -0.19    1.9 km
+k1.aura-r60m0.5    n6  +0.02  +0.30  -0.26    1.9 km
+k1.aura-r60m2      n6  -0.02  +0.20  -0.24    1.2 km
+k1.swarm-r30       n6  -2.68  -3.13  -2.23    5.3 km
+k1.swarm-r60       n6  -3.13  -3.39  -2.87    3.3 km
+k1.swarm-r10       n6  -3.64  -3.38  -3.90   10.4 km
+none -4.19 -4.35
+k1.oracle +3.07 +1.84
+k1.jump +3.60 +2.69

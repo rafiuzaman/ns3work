@@ -1,0 +1,93 @@
+Table: On-time tasks with zero to five fixed UAVs at the planned hover points (Hyderabad, 60 vehicles, three RSUs). Means of ten traces; ± gives the half-width of the 95% confidence interval.
+
+| UAVs | Tasks on time (%) | Gain over no UAV (points) | Gain over one UAV fewer (points) | Vehicles covered (%) | Expected delivery | No server known (%) | Lost on the way up (%) |
+|---|---|---|---|---|---|---|---|
+| 0 | 31.1 | – | – | 62.4 | 0.36 | 14.0 | 42.9 |
+| 1 | 36.5 | +5.5 ± 2.6 | +5.5 ± 2.6* | 82.7 | 0.51 | 8.8 | 36.2 |
+| 2 | 43.9 | +12.8 ± 1.7 | +7.3 ± 3.3* | 88.2 | 0.58 | 7.0 | 30.4 |
+| 3 | 45.2 | +14.2 ± 2.1 | +1.4 ± 2.3 | 92.1 | 0.60 | 4.4 | 30.8 |
+| 4 | 49.1 | +18.1 ± 2.3 | +3.9 ± 2.2* | 94.3 | 0.63 | 2.8 | 26.0 |
+| 5 | 49.6 | +18.6 ± 2.1 | +0.5 ± 2.2 | 96.8 | 0.64 | 2.0 | 27.3 |
+
+Note. \* Holm-adjusted p < 0.05 in the test against one UAV fewer.
+
+Table: One UAV and two districts, with a shift of the demand after 600 s. Means of ten traces of 1,200 s.
+
+| Policy | Tasks on time (%) | Gain over the fixed plan (points) | Vehicles covered (%) | Expected delivery | Distance flown (km) |
+|---|---|---|---|---|---|
+| No UAV | 36.6 | −4.7 ± 1.5 | 79.2 | 0.42 | – |
+| Fixed plan | 41.3 | – | 90.5 | 0.55 | 0.0 |
+| Timetable | 44.8 | +3.5 ± 1.2* | 89.5 | 0.57 | 0.7 |
+| Chase | 43.9 | +2.6 ± 0.9* | 89.5 | 0.56 | 10.8 |
+| Cost-aware chase | 41.9 | +0.6 ± 0.5 | 90.1 | 0.56 | 1.0 |
+| Coverage chase† | 39.2 | −2.1 ± 1.5 | 88.5 | 0.49 | 14.2 |
+| Coverage swarm | 37.5 | −3.8 ± 1.0* | 88.6 | 0.47 | 5.3 |
+| True positions (reference) | 43.6 | +2.3 ± 1.8 | 89.6 | 0.56 | 11.1 |
+| No flight time (reference) | 43.1 | +1.8 ± 1.6 | 90.5 | 0.58 | 17.9 |
+
+Note. \* Holm-adjusted p < 0.05 in the family of six tests. † Added later (Section 4.3), outside the family.
+
+Table: Coverage chase against chase, which differ only in the goal of the plan, and against the fixed plan. Differences in on-time tasks in percentage points with 95% confidence intervals (ten traces).
+
+| Districts, shift | UAVs | On time (%) | Minus chase | p | Minus fixed plan | p |
+|---|---|---|---|---|---|---|
+| Two, 600 s | 1 | 39.2 | −4.7 (−6.2 to −3.2) | 0.002 | −2.1 (−3.7 to −0.6) | 0.037 |
+| Two, 600 s | 2 | 41.8 | −4.1 (−5.3 to −3.0) | 0.002 | −3.5 (−4.7 to −2.2) | 0.002 |
+| Two, 300 s | 1 | 37.1 | −4.9 (−6.1 to −3.8) | 0.002 | −3.4 (−4.5 to −2.4) | 0.002 |
+| Two, 300 s | 2 | 40.1 | −5.6 (−6.7 to −4.5) | 0.002 | −6.0 (−7.1 to −5.0) | 0.002 |
+| Two, no shift | 1 | 37.7 | −1.7 (−2.5 to −1.0) | 0.002 | −4.2 (−5.2 to −3.3) | 0.002 |
+| Two, no shift | 2 | 42.5 | −8.3 (−9.7 to −7.0) | 0.002 | −8.1 (−9.3 to −6.9) | 0.002 |
+| Three, 600 s | 1 | 32.5 | −4.9 (−6.0 to −3.7) | 0.002 | −3.8 (−4.8 to −2.7) | 0.002 |
+| Three, 600 s | 2 | 37.2 | −6.0 (−7.4 to −4.7) | 0.002 | −6.7 (−7.9 to −5.6) | 0.002 |
+| Three, 300 s | 1 | 31.2 | −6.3 (−7.7 to −4.8) | 0.002 | −6.1 (−7.6 to −4.5) | 0.002 |
+| Three, 300 s | 2 | 37.0 | −7.4 (−9.2 to −5.6) | 0.002 | −8.0 (−9.4 to −6.6) | 0.002 |
+
+Note. Wilcoxon signed-rank test, not corrected. Runs added later (Section 4.3).
+
+Table: Timetable whose departures are 60 to 120 s early or late at random. Differences in on-time tasks in percentage points with 95% confidence intervals (ten traces).
+
+| Districts, shift | UAVs | Minus fixed plan | p | Minus exact timetable | p |
+|---|---|---|---|---|---|
+| Two, 600 s | 1 | +2.5 (+1.1 to +3.8) | 0.010 | −1.0 (−2.4 to +0.3) | 0.064 |
+| Two, 600 s | 2 | +1.7 (+0.4 to +3.0) | 0.014 | −0.4 (−2.3 to +1.5) | 0.770 |
+| Two, 300 s | 1 | +0.2 (−0.9 to +1.3) | 0.922 | −0.7 (−2.2 to +0.9) | 0.275 |
+| Two, 300 s | 2 | +0.4 (−0.9 to +1.6) | 0.922 | −0.6 (−2.1 to +0.9) | 0.492 |
+| Three, 600 s | 1 | +1.4 (+0.4 to +2.4) | 0.006 | −0.8 (−2.0 to +0.3) | 0.160 |
+| Three, 600 s | 2 | −0.1 (−1.2 to +1.1) | 0.922 | −0.5 (−2.1 to +1.1) | 0.625 |
+| Three, 300 s | 1 | −1.0 (−1.7 to −0.3) | 0.014 | −0.3 (−1.3 to +0.7) | 0.557 |
+| Three, 300 s | 2 | −1.4 (−2.7 to −0.1) | 0.049 | −0.8 (−2.0 to +0.4) | 0.160 |
+
+Note. Wilcoxon signed-rank test, not corrected. Runs added later (Section 4.3).
+
+Table: A second fixed UAV against the best way of moving a single UAV. Differences in on-time tasks in percentage points with 95% confidence intervals (ten traces).
+
+| Districts, shift | Best moving policy, one UAV | On time (%) | Two fixed UAVs (%) | Difference | Adjusted p |
+|---|---|---|---|---|---|
+| Two, 600 s | Timetable | 44.8 | 45.3 | +0.5 (−0.4 to +1.3) | 0.375 |
+| Two, 300 s | Chase | 42.1 | 46.2 | +4.1 (+2.8 to +5.4) | 0.006 |
+| Two, no shift | Cost-aware chase | 41.8 | 50.6 | +8.8 (+7.4 to +10.2) | 0.006 |
+| Three, 600 s | Timetable | 38.5 | 43.9 | +5.5 (+5.0 to +5.9) | 0.004 |
+| Three, 300 s | Chase | 37.5 | 45.0 | +7.5 (+6.5 to +8.4) | 0.004 |
+
+Table: Policy minus fixed plan with the same number of UAVs, for all families of tests: difference in on-time tasks in percentage points ± half-width of the 95% confidence interval, and Holm-adjusted p in parentheses.
+
+| Policy | Two, 600 s, 1 UAV | Two, 300 s, 1 UAV | Two, no shift, 1 UAV | Two, 600 s, 2 UAVs | Two, 300 s, 2 UAVs | Two, no shift, 2 UAVs |
+|---|---|---|---|---|---|---|
+| Timetable | +3.5 ± 1.2 (0.012) | +0.8 ± 1.1 (0.211) | – | +2.1 ± 1.4 (0.068) | +0.9 ± 0.9 (0.322) | – |
+| Chase | +2.6 ± 0.9 (0.012) | +1.5 ± 1.0 (0.016) | −2.5 ± 0.8 (0.010) | +0.6 ± 1.2 (1.000) | −0.4 ± 1.4 (1.000) | +0.3 ± 1.3 (1.000) |
+| Cost-aware chase | +0.6 ± 0.5 (0.082) | +0.4 ± 1.0 (0.461) | −0.2 ± 0.3 (0.500) | 0.0 ± 0.5 (1.000) | −0.4 ± 1.2 (1.000) | −0.3 ± 0.8 (1.000) |
+| Coverage swarm | −3.8 ± 1.0 (0.012) | −4.3 ± 0.9 (0.012) | −7.0 ± 0.6 (0.010) | −5.5 ± 1.7 (0.012) | −8.1 ± 1.2 (0.012) | −10.9 ± 1.0 (0.010) |
+| True positions | +2.3 ± 1.8 (0.082) | +1.7 ± 0.5 (0.012) | −2.6 ± 1.2 (0.010) | +0.7 ± 1.4 (1.000) | −0.4 ± 0.9 (1.000) | −0.1 ± 1.1 (1.000) |
+| No flight time | +1.8 ± 1.6 (0.082) | +1.8 ± 0.9 (0.018) | −1.3 ± 1.0 (0.055) | −0.2 ± 1.6 (1.000) | 0.0 ± 1.3 (1.000) | −2.3 ± 1.1 (0.010) |
+
+Table: As Table A.1, with three districts.
+
+| Policy | Three, 600 s, 1 UAV | Three, 300 s, 1 UAV | Three, 600 s, 2 UAVs | Three, 300 s, 2 UAVs |
+|---|---|---|---|---|
+| Timetable | +2.2 ± 0.6 (0.012) | −0.7 ± 0.9 (0.697) | +0.4 ± 0.6 (0.289) | −0.6 ± 0.7 (0.523) |
+| Chase | +1.1 ± 1.0 (0.064) | +0.2 ± 0.9 (0.863) | −0.7 ± 0.4 (0.031) | −0.6 ± 1.1 (0.697) |
+| Cost-aware chase | +1.0 ± 0.8 (0.059) | −0.4 ± 0.8 (0.863) | −1.4 ± 0.7 (0.029) | −0.7 ± 1.1 (0.697) |
+| Coverage swarm | −7.3 ± 0.8 (0.012) | −8.5 ± 0.8 (0.012) | −12.1 ± 1.0 (0.012) | −12.5 ± 1.2 (0.012) |
+| True positions | +1.3 ± 1.1 (0.059) | +0.7 ± 0.7 (0.375) | −0.1 ± 0.6 (0.695) | 0.0 ± 1.1 (0.697) |
+| No flight time | +1.5 ± 1.1 (0.012) | +1.9 ± 0.7 (0.012) | −1.2 ± 1.2 (0.252) | −1.1 ± 0.9 (0.244) |
+

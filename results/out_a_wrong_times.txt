@@ -1,0 +1,9 @@
+errors n 334 min|e| 60.4 max|e| 118.2 late share 0.57
+2d p600 K=1 on 43.74 | -fixed +2.47 ± 1.35 above 8 p 0.0098 | -tt -1.05 ± 1.33 above 2 p 0.0645 | -none +7.15 ± 1.02 above 10 p 0.0020
+2d p600 K=2 on 46.96 | -fixed +1.71 ± 1.32 above 8 p 0.0137 | -tt -0.39 ± 1.90 above 5 p 0.7695 | -none +10.37 ± 1.20 above 10 p 0.0020
+2d p300 K=1 on 40.77 | -fixed +0.18 ± 1.12 above 5 p 0.9219 | -tt -0.67 ± 1.57 above 3 p 0.2754 | -none +5.68 ± 1.15 above 10 p 0.0020
+2d p300 K=2 on 46.52 | -fixed +0.35 ± 1.28 above 5 p 0.9219 | -tt -0.58 ± 1.53 above 3 p 0.4922 | -none +11.43 ± 1.19 above 10 p 0.0020
+3d p600 K=1 on 37.62 | -fixed +1.40 ± 0.98 above 9 p 0.0059 | -tt -0.84 ± 1.16 above 3 p 0.1602 | -none +9.71 ± 0.94 above 10 p 0.0020
+3d p600 K=2 on 43.88 | -fixed -0.07 ± 1.14 above 5 p 0.9219 | -tt -0.51 ± 1.58 above 5 p 0.6250 | -none +15.97 ± 1.14 above 10 p 0.0020
+3d p300 K=1 on 36.30 | -fixed -0.99 ± 0.68 above 2 p 0.0137 | -tt -0.32 ± 1.02 above 4 p 0.5566 | -none +8.50 ± 0.76 above 10 p 0.0020
+3d p300 K=2 on 43.56 | -fixed -1.40 ± 1.25 above 2 p 0.0488 | -tt -0.77 ± 1.19 above 2 p 0.1602 | -none +15.76 ± 0.98 above 10 p 0.0020

@@ -1,0 +1,109 @@
+incomplete []
+
+== 2d p600: on time %, coverage %, expected delivery, km
+  k1.aura     41.90   90.1  0.563    1.0
+  k1.chase    43.86   89.5  0.564   10.8
+  k1.fixed    41.27   90.5  0.555    0.0
+  k1.jump     43.08   90.5  0.583   17.9
+  k1.oracle   43.57   89.6  0.563   11.1
+  k1.swarm    37.48   88.6  0.472    5.3
+  k1.tt       44.79   89.5  0.569    0.7
+  k2.aura     45.22   94.1  0.607    1.4
+  k2.chase    45.89   94.2  0.603   24.6
+  k2.fixed    45.25   93.5  0.603    0.0
+  k2.jump     45.02   95.2  0.626   52.4
+  k2.oracle   45.96   94.3  0.605   24.8
+  k2.swarm    39.74   92.3  0.512   14.5
+  k2.tt       47.35   94.2  0.606    1.7
+  none        36.59   79.2  0.424    0.0
+
+== 2d p300: on time %, coverage %, expected delivery, km
+  k1.aura     40.97   89.6  0.542    3.0
+  k1.chase    42.08   89.0  0.541   11.9
+  k1.fixed    40.59   90.5  0.551    0.0
+  k1.jump     42.34   90.8  0.577   20.3
+  k1.oracle   42.30   89.1  0.542   12.0
+  k1.swarm    36.29   88.0  0.458    5.6
+  k1.tt       41.43   90.4  0.556    0.3
+  k2.aura     45.79   94.0  0.601    2.4
+  k2.chase    45.73   94.1  0.601   24.9
+  k2.fixed    46.16   93.7  0.606    0.0
+  k2.jump     46.21   95.3  0.623   49.3
+  k2.oracle   45.78   94.3  0.602   24.8
+  k2.swarm    38.04   91.4  0.495   16.2
+  k2.tt       47.10   93.8  0.612    0.3
+  none        35.09   77.9  0.412    0.0
+
+== 2d p0: on time %, coverage %, expected delivery, km
+  k1.aura     41.75   88.4  0.529    0.4
+  k1.chase    39.49   85.8  0.478   14.1
+  k1.fixed    41.96   88.6  0.532    0.0
+  k1.jump     40.70   88.6  0.530   36.6
+  k1.oracle   39.39   85.7  0.475   14.4
+  k1.swarm    34.96   82.4  0.415    5.4
+  k2.aura     50.27   91.7  0.595    0.5
+  k2.chase    50.81   92.4  0.590   23.6
+  k2.fixed    50.56   91.5  0.597    0.0
+  k2.jump     48.27   93.3  0.600   40.5
+  k2.oracle   50.45   92.4  0.590   24.0
+  k2.swarm    39.66   89.5  0.476   16.6
+  none        34.59   73.6  0.391    0.0
+
+## F1 p600 K=1
+  p600 k1.aura    - k1.fixed   +0.62 ± 0.49  above0  8/10  p 0.0371  Holm 0.0820
+  p600 k1.chase   - k1.fixed   +2.59 ± 0.87  above0 10/10  p 0.0020  Holm 0.0117
+  p600 k1.swarm   - k1.fixed   -3.79 ± 0.98  above0  0/10  p 0.0020  Holm 0.0117
+  p600 k1.tt      - k1.fixed   +3.52 ± 1.17  above0 10/10  p 0.0020  Holm 0.0117
+  p600 k1.oracle  - k1.fixed   +2.30 ± 1.83  above0  9/10  p 0.0273  Holm 0.0820
+  p600 k1.jump    - k1.fixed   +1.81 ± 1.56  above0  8/10  p 0.0371  Holm 0.0820
+
+## F1 p600 K=2
+  p600 k2.aura    - k2.fixed   -0.03 ± 0.47  above0  5/10  p 1.0000  Holm 1.0000
+  p600 k2.chase   - k2.fixed   +0.64 ± 1.15  above0  7/10  p 0.3750  Holm 1.0000
+  p600 k2.swarm   - k2.fixed   -5.51 ± 1.68  above0  0/10  p 0.0020  Holm 0.0117
+  p600 k2.tt      - k2.fixed   +2.10 ± 1.42  above0  8/10  p 0.0137  Holm 0.0684
+  p600 k2.oracle  - k2.fixed   +0.71 ± 1.36  above0  6/10  p 0.4922  Holm 1.0000
+  p600 k2.jump    - k2.fixed   -0.23 ± 1.59  above0  5/10  p 1.0000  Holm 1.0000
+
+## F1 p300 K=1
+  p300 k1.aura    - k1.fixed   +0.38 ± 1.04  above0  6/10  p 0.4609  Holm 0.4609
+  p300 k1.chase   - k1.fixed   +1.49 ± 1.05  above0  9/10  p 0.0039  Holm 0.0156
+  p300 k1.swarm   - k1.fixed   -4.30 ± 0.91  above0  0/10  p 0.0020  Holm 0.0117
+  p300 k1.tt      - k1.fixed   +0.85 ± 1.06  above0  8/10  p 0.1055  Holm 0.2109
+  p300 k1.oracle  - k1.fixed   +1.71 ± 0.53  above0 10/10  p 0.0020  Holm 0.0117
+  p300 k1.jump    - k1.fixed   +1.76 ± 0.86  above0  9/10  p 0.0059  Holm 0.0176
+
+## F1 p300 K=2
+  p300 k2.aura    - k2.fixed   -0.38 ± 1.19  above0  3/10  p 0.4609  Holm 1.0000
+  p300 k2.chase   - k2.fixed   -0.43 ± 1.42  above0  5/10  p 0.5566  Holm 1.0000
+  p300 k2.swarm   - k2.fixed   -8.12 ± 1.21  above0  0/10  p 0.0020  Holm 0.0117
+  p300 k2.tt      - k2.fixed   +0.94 ± 0.86  above0  8/10  p 0.0645  Holm 0.3223
+  p300 k2.oracle  - k2.fixed   -0.38 ± 0.94  above0  3/10  p 0.3477  Holm 1.0000
+  p300 k2.jump    - k2.fixed   +0.05 ± 1.32  above0  4/10  p 0.8457  Holm 1.0000
+
+## F4 p0 K=1
+  p0 k1.aura    - k1.fixed   -0.21 ± 0.32  above0  0/10  p 0.5000  Holm 0.5000
+  p0 k1.chase   - k1.fixed   -2.47 ± 0.82  above0  0/10  p 0.0020  Holm 0.0098
+  p0 k1.swarm   - k1.fixed   -7.00 ± 0.61  above0  0/10  p 0.0020  Holm 0.0098
+  p0 k1.oracle  - k1.fixed   -2.57 ± 1.17  above0  0/10  p 0.0020  Holm 0.0098
+  p0 k1.jump    - k1.fixed   -1.26 ± 0.98  above0  3/10  p 0.0273  Holm 0.0547
+
+## F4 p0 K=2
+  p0 k2.aura    - k2.fixed   -0.29 ± 0.79  above0  2/10  p 0.7500  Holm 1.0000
+  p0 k2.chase   - k2.fixed   +0.25 ± 1.33  above0  6/10  p 0.9219  Holm 1.0000
+  p0 k2.swarm   - k2.fixed  -10.90 ± 1.00  above0  0/10  p 0.0020  Holm 0.0098
+  p0 k2.oracle  - k2.fixed   -0.10 ± 1.14  above0  6/10  p 0.6250  Holm 1.0000
+  p0 k2.jump    - k2.fixed   -2.29 ± 1.05  above0  0/10  p 0.0020  Holm 0.0098
+
+## fixed minus none (descriptive)
+  p600 k1.fixed   - none       +4.68 ± 1.49  above0 10/10  p 0.0020  Holm 0.0117
+  p600 k2.fixed   - none       +8.66 ± 1.07  above0 10/10  p 0.0020  Holm 0.0117
+  p300 k1.fixed   - none       +5.50 ± 1.03  above0 10/10  p 0.0020  Holm 0.0117
+  p300 k2.fixed   - none      +11.08 ± 1.06  above0 10/10  p 0.0020  Holm 0.0117
+  p0 k1.fixed   - none       +7.38 ± 0.67  above0 10/10  p 0.0020  Holm 0.0117
+  p0 k2.fixed   - none      +15.97 ± 1.21  above0 10/10  p 0.0020  Holm 0.0117
+
+## F3 second fixed UAV minus best mover with one UAV
+  p600 k2.fixed   - k1.tt      +0.46 ± 0.85  above0  7/10  p 0.3750  Holm 0.3750
+  p300 k2.fixed   - k1.chase   +4.08 ± 1.27  above0 10/10  p 0.0020  Holm 0.0059
+  p0 k2.fixed   - k1.aura    +8.80 ± 1.43  above0 10/10  p 0.0020  Holm 0.0059

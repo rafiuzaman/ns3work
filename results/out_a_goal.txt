@@ -1,0 +1,10 @@
+2d p600 K=1 n=10 on 39.17 | -chase -4.69 (-6.19 to -3.20) above 0 p 0.0020 | -fixed -2.10 (-3.65 to -0.56) above 3 p 0.0371 | -swarm +1.69 (+0.23 to +3.15) above 9 p 0.0195
+2d p600 K=2 n=10 on 41.77 | -chase -4.12 (-5.29 to -2.96) above 0 p 0.0020 | -fixed -3.49 (-4.75 to -2.22) above 0 p 0.0020 | -swarm +2.03 (+0.65 to +3.41) above 9 p 0.0059
+2d p300 K=1 n=10 on 37.14 | -chase -4.94 (-6.12 to -3.75) above 0 p 0.0020 | -fixed -3.44 (-4.45 to -2.44) above 0 p 0.0020 | -swarm +0.86 (+0.11 to +1.60) above 8 p 0.0371
+2d p300 K=2 n=10 on 40.12 | -chase -5.61 (-6.73 to -4.49) above 0 p 0.0020 | -fixed -6.04 (-7.10 to -4.98) above 0 p 0.0020 | -swarm +2.08 (+1.00 to +3.16) above 10 p 0.0020
+2d p0 K=1 n=10 on 37.75 | -chase -1.75 (-2.45 to -1.04) above 0 p 0.0020 | -fixed -4.22 (-5.17 to -3.27) above 0 p 0.0020 | -swarm +2.79 (+1.99 to +3.58) above 10 p 0.0020
+2d p0 K=2 n=10 on 42.48 | -chase -8.33 (-9.68 to -6.98) above 0 p 0.0020 | -fixed -8.07 (-9.27 to -6.88) above 0 p 0.0020 | -swarm +2.82 (+1.13 to +4.51) above 9 p 0.0059
+3d p600 K=1 n=10 on 32.46 | -chase -4.86 (-5.97 to -3.74) above 0 p 0.0020 | -fixed -3.76 (-4.83 to -2.68) above 0 p 0.0020 | -swarm +3.56 (+2.86 to +4.26) above 10 p 0.0020
+3d p600 K=2 n=10 on 37.23 | -chase -6.02 (-7.36 to -4.68) above 0 p 0.0020 | -fixed -6.71 (-7.86 to -5.56) above 0 p 0.0020 | -swarm +5.40 (+4.68 to +6.11) above 10 p 0.0020
+3d p300 K=1 n=10 on 31.20 | -chase -6.28 (-7.75 to -4.80) above 0 p 0.0020 | -fixed -6.08 (-7.62 to -4.54) above 0 p 0.0020 | -swarm +2.46 (+1.46 to +3.47) above 10 p 0.0020
+3d p300 K=2 n=10 on 36.97 | -chase -7.37 (-9.18 to -5.56) above 0 p 0.0020 | -fixed -7.99 (-9.39 to -6.59) above 0 p 0.0020 | -swarm +4.51 (+3.33 to +5.69) above 10 p 0.0020

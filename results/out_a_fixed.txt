@@ -1,0 +1,61 @@
+cells 28
+unequal task counts 0
+['policy', 'routing', 'label', 'mobility', 'channel', 'shadowSigma', 'txPower', 'numVeh', 'numSrv', 'capTotal', 'capMix', 'rho', 'taskRate', 'workMean', 'nParts', 'deadline', 'advInterval', 'advTtl', 'wA', 'wB', 'hopMs', 'margin', 'theta', 'tMin', 'tMax', 'alasOff', 'simTime', 'run', 'generated', 'noServer', 'sent', 'arrived', 'expired', 'served', 'resultRx', 'onTime', 'onTimePct', 'lostUpload', 'lostResult', 'ctMeanMs', 'ctP95Ms', 'advSent', 'advFwd', 'advPkts', 'advKBps', 'advPerTask', 'partsSent', 'partsRx', 'switches', 'decisions', 'herd', 'jain', 'maxBacklogMs', 'overPct', 'predMaeMs', 'predBiasMs', 'predN', 'cap0', 'cap1', 'cap2', 'cap3', 'share0', 'util0', 'share1', 'util1', 'share2', 'util2', 'share3', 'util3']
+a400/k3.cover           onTimePct=  40.19 u_cov=   0.92 u_val=   0.60
+a600/k3.cover           onTimePct=  44.95 u_cov=   0.92 u_val=   0.60
+base/k1.cover           onTimePct=  36.53 u_cov=   0.83 u_val=   0.51
+base/k2.cover           onTimePct=  43.86 u_cov=   0.88 u_val=   0.58
+base/k3.cover           onTimePct=  45.22 u_cov=   0.92 u_val=   0.60
+base/k3.kmeans          onTimePct=  38.62 u_cov=   0.91 u_val=   0.51
+base/k3.spread          onTimePct=  33.60 u_cov=   0.66 u_val=   0.38
+base/k4.cover           onTimePct=  49.13 u_cov=   0.94 u_val=   0.63
+base/k5.cover           onTimePct=  49.64 u_cov=   0.97 u_val=   0.64
+base/none               onTimePct=  31.06 u_cov=   0.62 u_val=   0.36
+grid100/k3.cover        onTimePct=  70.81 u_cov=   1.00 u_val=   0.81
+grid100/none            onTimePct=  70.40 u_cov=   0.99 u_val=   0.80
+grid60/k3.cover         onTimePct=  78.26 u_cov=   1.00 u_val=   0.80
+grid60/none             onTimePct=  78.48 u_cov=   0.98 u_val=   0.78
+n100/k3.cover           onTimePct=  40.24 u_cov=   0.95 u_val=   0.62
+n100/none               onTimePct=  31.23 u_cov=   0.73 u_val=   0.41
+n40/k3.cover            onTimePct=  44.37 u_cov=   0.90 u_val=   0.59
+n40/none                onTimePct=  30.95 u_cov=   0.54 u_val=   0.33
+n80/k3.cover            onTimePct=  41.69 u_cov=   0.94 u_val=   0.61
+n80/none                onTimePct=  31.46 u_cov=   0.68 u_val=   0.39
+q0_018/k3.cover         onTimePct=  47.91 u_cov=   0.92 u_val=   0.60
+q0_018/none             onTimePct=  34.78 u_cov=   0.62 u_val=   0.36
+q0_072/k3.cover         onTimePct=  34.71 u_cov=   0.92 u_val=   0.60
+q0_072/none             onTimePct=  26.57 u_cov=   0.62 u_val=   0.36
+r2/k3.cover             onTimePct=  42.66 u_cov=   0.91 u_val=   0.59
+r2/none                 onTimePct=  29.26 u_cov=   0.59 u_val=   0.34
+r4/k3.cover             onTimePct=  52.45 u_cov=   0.95 u_val=   0.67
+r4/none                 onTimePct=  48.42 u_cov=   0.80 u_val=   0.51
+[('a400', 'k3.cover'), ('a600', 'k3.cover'), ('base', 'k1.cover'), ('base', 'k2.cover'), ('base', 'k3.cover'), ('base', 'k3.kmeans'), ('base', 'k3.spread'), ('base', 'k4.cover'), ('base', 'k5.cover'), ('base', 'none'), ('grid100', 'k3.cover'), ('grid100', 'none'), ('grid60', 'k3.cover'), ('grid60', 'none'), ('n100', 'k3.cover'), ('n100', 'none'), ('n40', 'k3.cover'), ('n40', 'none'), ('n80', 'k3.cover'), ('n80', 'none'), ('q0_018', 'k3.cover'), ('q0_018', 'none'), ('q0_072', 'k3.cover'), ('q0_072', 'none'), ('r2', 'k3.cover'), ('r2', 'none'), ('r4', 'k3.cover'), ('r4', 'none')]
+
+## K vs none onTimePct
+base/k1.cover          - none            +5.47 ± 2.60  wins 10/10  W 0.0020 holm 0.010 | t holm 0.0010
+base/k2.cover          - none           +12.80 ± 1.69  wins 10/10  W 0.0020 holm 0.010 | t holm 0.0000
+base/k3.cover          - none           +14.16 ± 2.07  wins 10/10  W 0.0020 holm 0.010 | t holm 0.0000
+base/k4.cover          - none           +18.06 ± 2.26  wins 10/10  W 0.0020 holm 0.010 | t holm 0.0000
+base/k5.cover          - none           +18.57 ± 2.06  wins 10/10  W 0.0020 holm 0.010 | t holm 0.0000
+
+## K step onTimePct
+base/k1.cover          - none            +5.47 ± 2.60  wins 10/10  W 0.0020 holm 0.010 | t holm 0.0041
+base/k2.cover          - k1.cover        +7.33 ± 3.33  wins 9/10  W 0.0039 holm 0.012 | t holm 0.0038
+base/k3.cover          - k2.cover        +1.36 ± 2.31  wins 6/10  W 0.3223 holm 0.645 | t holm 0.4343
+base/k4.cover          - k3.cover        +3.91 ± 2.15  wins 10/10  W 0.0020 holm 0.010 | t holm 0.0080
+base/k5.cover          - k4.cover        +0.51 ± 2.23  wins 5/10  W 0.7695 holm 0.770 | t holm 0.6188
+
+## plan onTimePct
+base/k3.cover          - k3.kmeans       +6.60 ± 2.78  wins 10/10  W 0.0020 holm 0.004 | t holm 0.0004
+base/k3.cover          - k3.spread      +11.62 ± 2.80  wins 10/10  W 0.0020 holm 0.004 | t holm 0.0000
+
+## subsets K3-none onTimePct
+grid100/k3.cover       - none            +0.41 ± 2.17  wins 6/10  W 0.6250 holm 1.000 | t holm 1.0000
+grid60/k3.cover        - none            -0.22 ± 1.91  wins 5/10  W 1.0000 holm 1.000 | t holm 1.0000
+n100/k3.cover          - none            +9.01 ± 1.64  wins 10/10  W 0.0020 holm 0.018 | t holm 0.0000
+n40/k3.cover           - none           +13.42 ± 2.15  wins 10/10  W 0.0020 holm 0.018 | t holm 0.0000
+n80/k3.cover           - none           +10.23 ± 2.65  wins 10/10  W 0.0020 holm 0.018 | t holm 0.0000
+q0_018/k3.cover        - none           +13.13 ± 1.93  wins 10/10  W 0.0020 holm 0.018 | t holm 0.0000
+q0_072/k3.cover        - none            +8.14 ± 2.03  wins 10/10  W 0.0020 holm 0.018 | t holm 0.0000
+r2/k3.cover            - none           +13.40 ± 2.51  wins 10/10  W 0.0020 holm 0.018 | t holm 0.0000
+r4/k3.cover            - none            +4.04 ± 1.86  wins 10/10  W 0.0020 holm 0.018 | t holm 0.0025

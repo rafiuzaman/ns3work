@@ -1,0 +1,52 @@
+each number of UAVs against one fewer
+  base-k1.cover - base-none: 5.47 +- 2.60, Holm p 0.0098, above 0: 10/10
+  base-k2.cover - base-k1.cover: 7.33 +- 3.33, Holm p 0.0117, above 0: 9/10
+  base-k3.cover - base-k2.cover: 1.36 +- 2.31, Holm p 0.6445, above 0: 6/10
+  base-k4.cover - base-k3.cover: 3.91 +- 2.15, Holm p 0.0098, above 0: 10/10
+  base-k5.cover - base-k4.cover: 0.51 +- 2.23, Holm p 0.7695, above 0: 5/10
+plan method
+  base-k3.cover - base-k3.kmeans: 6.60 +- 2.78, Holm p 0.0039, above 0: 10/10
+  base-k3.cover - base-k3.spread: 11.62 +- 2.80, Holm p 0.0039, above 0: 10/10
+nine subsets
+  n40-k3.cover - n40-none: 13.42 +- 2.15, Holm p 0.0176, above 0: 10/10
+  n80-k3.cover - n80-none: 10.23 +- 2.65, Holm p 0.0176, above 0: 10/10
+  n100-k3.cover - n100-none: 9.01 +- 1.64, Holm p 0.0176, above 0: 10/10
+  r2-k3.cover - r2-none: 13.40 +- 2.51, Holm p 0.0176, above 0: 10/10
+  r4-k3.cover - r4-none: 4.04 +- 1.86, Holm p 0.0176, above 0: 10/10
+  q0_018-k3.cover - q0_018-none: 13.13 +- 1.93, Holm p 0.0176, above 0: 10/10
+  q0_072-k3.cover - q0_072-none: 8.14 +- 2.03, Holm p 0.0176, above 0: 10/10
+  grid60-k3.cover - grid60-none: -0.22 +- 1.91, Holm p 1.0000, above 0: 5/10
+  grid100-k3.cover - grid100-none: 0.41 +- 2.17, Holm p 1.0000, above 0: 6/10
+air range (added afterwards)
+  a400-k3.cover - base-k3.cover: -5.03 +- 2.79, Holm p 0.0039, above 0: 0/10
+  a600-k3.cover - base-k3.cover: -0.27 +- 2.77, Holm p 0.9219, above 0: 6/10
+                  noServer  lostUpload  expired  lostResult  late  onTime
+key                                                                      
+a400-k3.cover          7.2        34.9      2.3        11.3   4.1    40.2
+a600-k3.cover          3.3        33.8      2.9         9.9   5.1    45.0
+base-k1.cover          8.8        36.2      3.9         9.7   4.8    36.5
+base-k2.cover          7.0        30.4      2.9        10.7   5.2    43.9
+base-k3.cover          4.4        30.8      3.1        11.4   5.1    45.2
+base-k3.kmeans         4.4        38.4      3.4        10.5   4.6    38.6
+base-k3.spread        12.1        42.1      1.5         7.7   2.9    33.6
+base-k4.cover          2.8        26.1      4.2        11.0   6.8    49.1
+base-k5.cover          2.0        27.4      4.2         9.5   7.2    49.6
+base-none             14.0        42.9      1.7         7.5   2.7    31.1
+grid100-k3.cover       0.0         7.9      7.0         4.2  10.1    70.8
+grid100-none           0.0         7.8      7.4         4.1  10.3    70.4
+grid60-k3.cover        0.0         8.9      1.9         5.6   5.4    78.3
+grid60-none            0.0         9.2      2.1         4.4   5.7    78.5
+n100-k3.cover          2.3        29.3      8.3        11.7   8.1    40.2
+n100-none              7.4        42.9      5.0         8.3   5.2    31.2
+n40-k3.cover           6.1        32.8      2.3        10.8   3.7    44.4
+n40-none              23.5        36.8      0.9         5.9   2.0    31.0
+n80-k3.cover           3.2        31.2      5.4        11.5   7.0    41.7
+n80-none              10.4        42.9      3.1         8.2   3.8    31.5
+q0_018-k3.cover        4.9        32.2      1.9         9.8   3.2    47.9
+q0_018-none           14.2        40.5      0.8         7.6   2.2    34.8
+q0_072-k3.cover        4.2        32.7     10.1        10.3   8.0    34.7
+q0_072-none           14.0        42.9      5.4         6.4   4.8    26.6
+r2-k3.cover            4.9        32.6      3.2        11.2   5.5    42.7
+r2-none               16.6        41.5      2.3         7.5   2.9    29.3
+r4-k3.cover            2.0        27.9      2.1        10.8   4.8    52.5
+r4-none                6.2        32.5      1.5         7.4   3.9    48.4

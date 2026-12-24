@@ -1,0 +1,17 @@
+setting              gen  noSrv lostUp expired notServed lostRes late | onTime
+base/none              348  14.0   42.9    1.7    0.0     7.6    2.7 |  31.1  sum 100.0  sent-arr-lu 0.0
+base/k1.cover          348   8.8   36.2    4.0    0.0     9.7    4.8 |  36.5  sum 100.0  sent-arr-lu 0.0
+base/k2.cover          348   7.0   30.4    2.9    0.0    10.8    5.2 |  43.8  sum 100.0  sent-arr-lu 0.0
+base/k3.cover          348   4.4   30.8    3.1    0.0    11.4    5.1 |  45.2  sum 100.0  sent-arr-lu 0.0
+base/k4.cover          348   2.8   26.0    4.2    0.0    11.0    6.8 |  49.2  sum 100.0  sent-arr-lu 0.0
+base/k5.cover          348   2.0   27.3    4.3    0.0     9.6    7.3 |  49.7  sum 100.0  sent-arr-lu 0.0
+base/k3.kmeans         348   4.4   38.4    3.4    0.0    10.5    4.6 |  38.6  sum 100.0  sent-arr-lu 0.0
+base/k3.spread         348  12.1   42.1    1.6    0.0     7.7    2.9 |  33.6  sum 100.0  sent-arr-lu 0.0
+q0_072/none            696  14.0   42.9    5.4    0.0     6.4    4.7 |  26.6  sum 100.0  sent-arr-lu 0.0
+q0_072/k3.cover        696   4.2   32.7   10.1    0.0    10.3    8.0 |  34.7  sum 100.0  sent-arr-lu 0.0
+q0_018/none            176  14.2   40.5    0.8    0.0     7.6    2.2 |  34.7  sum 100.0  sent-arr-lu 0.0
+q0_018/k3.cover        176   4.8   32.2    1.9    0.0     9.8    3.3 |  47.9  sum 100.0  sent-arr-lu 0.0
+r4/none                348   6.2   32.5    1.5    0.0     7.4    3.9 |  48.4  sum 100.0  sent-arr-lu 0.0
+r4/k3.cover            348   2.0   27.8    2.1    0.0    10.8    4.8 |  52.5  sum 100.0  sent-arr-lu 0.0
+grid60/none            306   0.0    9.2    2.1    0.0     4.4    5.7 |  78.5  sum 100.0  sent-arr-lu 0.0
+grid60/k3.cover        306   0.0    8.9    1.9    0.0     5.6    5.4 |  78.2  sum 100.0  sent-arr-lu 0.0

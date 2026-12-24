@@ -1,0 +1,5 @@
+# program, md5 of the file used for the runs, md5 of the file here (only comments and help texts differ)
+vec4-uav.cc 098bb0e1d3ae12cbac8bccdf5e7b1563 e13685f3d55c5fd1f4645d6ff28a0e43
+vec5-uav.cc c636301927cb0f739fa8c33143150383 54a5b504e9bed4c4ab784e21b004f1a6
+vec6-uav.cc dd4a45da27d5c4b89793fba35f266d86 5cb8da94cf9736d8465a83d2af52be6e
+vec7-uav.cc e3f6b89b7c4d963557b7046527c87b31 537b815f9e9756b2db0aaabbf5463a8d
